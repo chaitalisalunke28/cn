@@ -1,5 +1,13 @@
+
+# Executable files
 *.exe
+
+# Object and compiled files
 *.o
 *.obj
-.vscode/
-.env
+*.dll
+*.pdb
+
+# Build folders
+build/
+dist/
